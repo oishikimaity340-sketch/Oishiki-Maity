@@ -1,23 +1,18 @@
-student = {
-    "name": "Oishiki Maity",
-    "email": "oishikimaity340@gmail.com",
-    "course": "BBA General",
-    "college": "BGC",
-}
+ # 👋 Hi, I'm Oishiki Maity
 
-marks = {
-    "10th": {"obtained": 613, "total": 700},
-    "12th": {"obtained": 423, "total": 500},
-}
+## 🎓 About Me
+I'm a BBA (General) student at BGC, interested in business and management.
 
-def percentage(obtained, total):
-    return round(obtained / total * 100, 2)
+## 📋 Academic Details
 
-print("===== STUDENT PROFILE =====")
-for key, value in student.items():
-    print(f"{key.capitalize():<10}: {value}")
+| Detail          | Information                |
+|-----------------|----------------------------|
+| **Name**        | Oishiki Maity              |
+| **Email**       | oishikimaity340@gmail.com  |
+| **10th Marks**  | 613                        |
+| **12th Marks**  | 423                        |
+| **Course**      | BBA (General)              |
+| **College**     | BGC                        |
 
-print("\n===== ACADEMIC RECORD =====")
-for level, m in marks.items():
-    pct = percentage(m["obtained"], m["total"])
-    print(f"{level}: {m['obtained']}/{m['total']} -> {pct}%")
+## 📫 Contact
+- Email: [oishikimaity340@gmail.com](mailto:oishikimaity340@gmail.com)
